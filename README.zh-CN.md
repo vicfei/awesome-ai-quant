@@ -21,37 +21,37 @@
 ## 排行榜
 
 <!-- BEGIN: leaderboard -->
-_CI 每周自动更新 · 最近一次 2026-12-02 · 周增量相对上一次快照计算_
+_CI 每周自动更新 · 最近一次 2026-12-07 · 周增量相对上一次快照计算_
 
 **总星数 Top 10**
 
 | # | 项目 | ★ | 周增量 |
 |---|---|---:|---:|
-| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124.3k | +658 |
-| 2 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.0k | +289 |
-| 3 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64.9k | +95 |
-| 4 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.5k | +227 |
-| 5 | [qlib](https://github.com/microsoft/qlib) | 50.8k | +214 |
-| 6 | [Kronos](https://github.com/shiyu-coder/Kronos) | 48.4k | +229 |
-| 7 | [vnpy](https://github.com/vnpy/vnpy) | 46.6k | +96 |
-| 8 | [ccxt](https://github.com/ccxt/ccxt) | 45.1k | +81 |
-| 9 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39.4k | +675 |
-| 10 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | 32.0k | +196 |
+| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 125.6k | +1309 |
+| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76.5k | — |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.1k | +136 |
+| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.0k | +90 |
+| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.6k | +177 |
+| 6 | [qlib](https://github.com/microsoft/qlib) | 50.9k | +140 |
+| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 48.5k | +143 |
+| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.6k | +65 |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.1k | +51 |
+| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39.8k | +319 |
 
 **周增速 Top 10**
 
 | # | 项目 | 周增量 | ★ |
 |---|---|---:|---:|
-| 1 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +675 | 39.4k |
-| 2 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +658 | 124.3k |
-| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +289 | 76.0k |
-| 4 | [Kronos](https://github.com/shiyu-coder/Kronos) | +229 | 48.4k |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | +227 | 57.5k |
-| 6 | [qlib](https://github.com/microsoft/qlib) | +214 | 50.8k |
-| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +196 | 32.0k |
-| 8 | [vnpy](https://github.com/vnpy/vnpy) | +96 | 46.6k |
-| 9 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +95 | 64.9k |
-| 10 | [RD-Agent](https://github.com/microsoft/RD-Agent) | +92 | 15.6k |
+| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +1309 | 125.6k |
+| 2 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +319 | 39.8k |
+| 3 | [freqtrade](https://github.com/freqtrade/freqtrade) | +177 | 57.6k |
+| 4 | [Kronos](https://github.com/shiyu-coder/Kronos) | +143 | 48.5k |
+| 5 | [qlib](https://github.com/microsoft/qlib) | +140 | 50.9k |
+| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +136 | 76.1k |
+| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +120 | 32.1k |
+| 8 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +90 | 65.0k |
+| 9 | [RD-Agent](https://github.com/microsoft/RD-Agent) | +81 | 15.7k |
+| 10 | [vnpy](https://github.com/vnpy/vnpy) | +65 | 46.6k |
 <!-- END: leaderboard -->
 
 ## 目录
@@ -81,10 +81,11 @@ _CI 每周自动更新 · 最近一次 2026-12-02 · 周增量相对上一次快
 | 项目 | ★ | 做什么 | AI 工程师为什么在意 |
 |---|---:|---|---|
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 117k | 多 Agent：分析师→研究员（多空辩论）→交易员→风控。arXiv:2412.20138 | 金融决策最完整的 Agent 架构；用 Jev 筛选社交帖子 |
+| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)（DSA） | 76k | 六市场（A/H/美/日/韩/台）每日 LLM 研究：多源行情+新闻 → 决策仪表盘（评分、买卖点位、风险警报）推送企微/飞书/TG/邮箱；Fork 后 GitHub Actions 零成本定时跑。arXiv:2608.26990 | 证据感知编排 + 真实的结局回评：每条信号按前向 1/3/5/10 日收盘判 hit/miss/neutral，技能命中率 ≥60% 自动升级、≤40% 降级、校准需 n≥30——生成者/裁判分离，散户工具里罕见的纪律 |
 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64k | AI 对冲基金团队：Graham/Buffett/Munger 投资人 Agent→基金经理综合 | 每个"投资人"是一个系统提示词 Agent——人设即策略的最干净示例；把 TypeSafe (Jev) 列为一等提供商 |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 37k | 个人交易 Agent；FastAPI + React；影子账户（先模拟再实盘） | "安全上手"设计（先影子后真实）是每个 AI-金融产品都需要的信任模式 |
 
-**三个项目的共同模式**：LLM Agent 提议（分析、辩论、论点），决策模型判断（是信号吗？确信度多高？），代码组合交易。
+**四个项目的共同模式**：LLM Agent 提议（分析、辩论、论点），决策模型判断（是信号吗？确信度多高？），代码组合交易。DSA 补上了其他三家没闭环的一环——前向结局回评为昨天的判断打分，让意见累积 track record 而不是蒸发。
 
 ## LLM 因子挖掘
 
