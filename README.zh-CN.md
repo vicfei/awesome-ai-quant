@@ -21,37 +21,37 @@
 ## 排行榜
 
 <!-- BEGIN: leaderboard -->
-_CI 每周自动更新 · 最近一次 2026-12-07 · 周增量相对上一次快照计算_
+_CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快照计算_
 
 **总星数 Top 10**
 
 | # | 项目 | ★ | 周增量 |
 |---|---|---:|---:|
-| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 125.6k | +1309 |
-| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76.5k | — |
-| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.1k | +136 |
-| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.0k | +90 |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.6k | +177 |
-| 6 | [qlib](https://github.com/microsoft/qlib) | 50.9k | +140 |
-| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 48.5k | +143 |
-| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.6k | +65 |
-| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.1k | +51 |
-| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39.8k | +319 |
+| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 125.8k | +159 |
+| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76.9k | +381 |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.2k | +48 |
+| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +25 |
+| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.7k | +55 |
+| 6 | [qlib](https://github.com/microsoft/qlib) | 50.9k | +29 |
+| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 48.6k | +99 |
+| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +25 |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.1k | +21 |
+| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39.8k | +67 |
 
 **周增速 Top 10**
 
 | # | 项目 | 周增量 | ★ |
 |---|---|---:|---:|
-| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +1309 | 125.6k |
-| 2 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +319 | 39.8k |
-| 3 | [freqtrade](https://github.com/freqtrade/freqtrade) | +177 | 57.6k |
-| 4 | [Kronos](https://github.com/shiyu-coder/Kronos) | +143 | 48.5k |
-| 5 | [qlib](https://github.com/microsoft/qlib) | +140 | 50.9k |
-| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +136 | 76.1k |
-| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +120 | 32.1k |
-| 8 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +90 | 65.0k |
-| 9 | [RD-Agent](https://github.com/microsoft/RD-Agent) | +81 | 15.7k |
-| 10 | [vnpy](https://github.com/vnpy/vnpy) | +65 | 46.6k |
+| 1 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +381 | 76.9k |
+| 2 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +159 | 125.8k |
+| 3 | [Kronos](https://github.com/shiyu-coder/Kronos) | +99 | 48.6k |
+| 4 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +67 | 39.8k |
+| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | +55 | 57.7k |
+| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +48 | 76.2k |
+| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +47 | 32.1k |
+| 8 | [qlib](https://github.com/microsoft/qlib) | +29 | 50.9k |
+| 9 | [akshare](https://github.com/akfamily/akshare) | +29 | 23.6k |
+| 10 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +25 | 65.1k |
 <!-- END: leaderboard -->
 
 ## 目录
