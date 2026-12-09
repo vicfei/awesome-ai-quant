@@ -116,6 +116,9 @@ Typed questions (Choice/Score/Noul) applied to financial judgments — the quest
 
 **Why this matters for quant**: financial decisions are high-frequency small judgments ("is this signal?", "how strong is the evidence?", "what regime?") — exactly the shape decision models optimize for. Calibration (0.7 = 7 out of 10 correct) maps directly to position sizing.
 
+
+**Practice note** — [Decision signal gating](notes/decision-signal-gating.md): the two-stage cascade (Noul gate → conviction Score) that filters a trading agent's input stream before it reaches reasoning — threshold directions (bias toward false-pass: a dropped signal is unrecoverable alpha, a passed meme costs one analysis cycle), four finance-specific failure modes (the gate is near-sighted, filters noise not manipulation, regime drift, Chinese forum dialects), and the compliance boundary (the gate ranks what analysts see; it never decides what the account buys).
+
 ## Foundation Models × Finance
 
 Foundation models pre-trained on financial data: tabular FMs predict in-context from a table; sequence FMs generate future K-line paths.
