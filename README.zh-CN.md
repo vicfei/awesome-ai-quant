@@ -21,37 +21,37 @@
 ## 排行榜
 
 <!-- BEGIN: leaderboard -->
-_CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快照计算_
+_CI 每周自动更新 · 最近一次 2026-12-14 · 周增量相对上一次快照计算_
 
 **总星数 Top 10**
 
 | # | 项目 | ★ | 周增量 |
 |---|---|---:|---:|
-| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 125.8k | +159 |
-| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76.9k | +381 |
-| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.2k | +48 |
-| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +25 |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.7k | +55 |
-| 6 | [qlib](https://github.com/microsoft/qlib) | 50.9k | +29 |
-| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 48.6k | +99 |
-| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +25 |
-| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.1k | +21 |
-| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39.8k | +67 |
+| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126.3k | +649 |
+| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77.3k | +845 |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.3k | +229 |
+| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +86 |
+| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.9k | +289 |
+| 6 | [qlib](https://github.com/microsoft/qlib) | 51.1k | +166 |
+| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 49.2k | +685 |
+| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +100 |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.2k | +107 |
+| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40.1k | +287 |
 
 **周增速 Top 10**
 
 | # | 项目 | 周增量 | ★ |
 |---|---|---:|---:|
-| 1 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +381 | 76.9k |
-| 2 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +159 | 125.8k |
-| 3 | [Kronos](https://github.com/shiyu-coder/Kronos) | +99 | 48.6k |
-| 4 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +67 | 39.8k |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | +55 | 57.7k |
-| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +48 | 76.2k |
-| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +47 | 32.1k |
-| 8 | [qlib](https://github.com/microsoft/qlib) | +29 | 50.9k |
-| 9 | [akshare](https://github.com/akfamily/akshare) | +29 | 23.6k |
-| 10 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +25 | 65.1k |
+| 1 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +845 | 77.3k |
+| 2 | [Kronos](https://github.com/shiyu-coder/Kronos) | +685 | 49.2k |
+| 3 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +649 | 126.3k |
+| 4 | [freqtrade](https://github.com/freqtrade/freqtrade) | +289 | 57.9k |
+| 5 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +287 | 40.1k |
+| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +229 | 76.3k |
+| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +206 | 32.3k |
+| 8 | [qlib](https://github.com/microsoft/qlib) | +166 | 51.1k |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | +107 | 45.2k |
+| 10 | [akshare](https://github.com/akfamily/akshare) | +105 | 23.7k |
 <!-- END: leaderboard -->
 
 ## 目录
@@ -84,15 +84,18 @@ _CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快
 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)（DSA） | 76k | 六市场（A/H/美/日/韩/台）每日 LLM 研究：多源行情+新闻 → 决策仪表盘（评分、买卖点位、风险警报）推送企微/飞书/TG/邮箱；Fork 后 GitHub Actions 零成本定时跑。arXiv:2608.26990 | 证据感知编排 + 真实的结局回评：每条信号按前向 1/3/5/10 日收盘判 hit/miss/neutral，技能命中率 ≥60% 自动升级、≤40% 降级、校准需 n≥30——生成者/裁判分离，散户工具里罕见的纪律 |
 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64k | AI 对冲基金团队：Graham/Buffett/Munger 投资人 Agent→基金经理综合 | 每个"投资人"是一个系统提示词 Agent——人设即策略的最干净示例；把 TypeSafe (Jev) 列为一等提供商 |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 37k | 个人交易 Agent；FastAPI + React；影子账户（先模拟再实盘） | "安全上手"设计（先影子后真实）是每个 AI-金融产品都需要的信任模式 |
+| [tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | 1.5k | 交易 Agent 的持久记忆+决策审计链：记录每笔交易决策、按结局加权召回历史 setup、防篡改日志 | Agent 问责的"记忆"半边——DSA 给昨天的判断打分，tradememory 让它们可召回；没有这层的 Agent 会忘掉每一课学费 |
 
-**四个项目的共同模式**：LLM Agent 提议（分析、辩论、论点），决策模型判断（是信号吗？确信度多高？），代码组合交易。DSA 补上了其他三家没闭环的一环——前向结局回评为昨天的判断打分，让意见累积 track record 而不是蒸发。
+**各框架的共同模式**：LLM Agent 提议（分析、辩论、论点），决策模型判断（是信号吗？确信度多高？），代码组合交易。闭环由两半拼成：DSA 为昨天的判断打分（裁判），tradememory 让判断可召回（记忆）——让意见累积 track record 而不是蒸发。
 
 ## LLM 因子挖掘
 
 | 项目 | ★ | 做什么 | AI 工程师为什么在意 |
 |---|---:|---|---|
 | [RD-Agent](https://github.com/microsoft/RD-Agent)（微软） | 15k | 通用 R&D 自动化；量化场景做因子-模型协同优化。$10 成本、2× ARR | "Agent 做研究"范式——因子假设→代码→评估→迭代，全自动 |
+| [ai_quant_trade](https://github.com/charliedream1/ai_quant_trade) | 6.8k | 多因子截面参考实现：因子计算→Z-score→等权/IC 加权→TopN，中文 AI 量化学习系列之一 | 非 LLM 基线——让 LLM 挖的因子组合先打赢这条透明管线，再谈相信 Agent |
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | LLM 驱动的自进化因子挖掘。arXiv:2602.07085 | 进化策略 + LLM 假设生成 = 不需要人类因子直觉的自动 alpha 发现 |
+| [alphalens-reloaded](https://github.com/stefan-jansen/alphalens-reloaded) | 714 | 单因子评估标准：IC 及衰减、分层收益、换手率——Quantopian alphalens 的维护版 | 本板块的"裁判"腿：Agent 负责挖，alphalens 纪律负责打分——没有这层评估的挖掘就是自欺 |
 | [AlphaAgent](https://github.com/RndmVariableQ/AlphaAgent) | 426 | A 股多因子框架：DSL 因子表达 + FactorZoo 评估 + 可选 LLM 挖掘 | 工程化好：因子用 DSL（不是 Python）、评估管线带 IC/换手/分位报告 |
 
 **共同洞见**：因子挖掘是搜索问题（巨大表达式空间）× 评估问题（过拟合风险）。LLM Agent 收窄搜索；纪律性评估（walk-forward、样本外）防止自欺。
@@ -107,9 +110,6 @@ _CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快
 | [Clef](https://huggingface.co/Cloudflare/clef)（Cloudflare） | Apache-2.0 开放权重；视觉 + 64k 上下文；Jev 兼容 |
 
 **为什么这对量化重要**：金融决策是高频小判断（"这是信号吗""证据多强""什么市场状态"）——恰好是决策模型优化的形态。校准（0.7 = 十次对七次）直接映射到仓位规则。
-
-
-**实践笔记**——[决策信号门](notes/decision-signal-gating.md)：交易 Agent 的输入流在进入推理前的两级级联（Noul 门 → conviction Score）——阈值方向（宁误放：丢信号是不可逆的 alpha 损失，放过一条梗图只浪费一个分析周期）、四个金融特有翻车点（门是近视的、滤噪声不滤操纵、市场状态漂移、中文论坛语体）、以及合规边界（门给分析师的阅读队列排序，永不直接决定账户买什么）。
 
 ## 基础模型 × 金融
 
@@ -143,6 +143,8 @@ _CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快
 | [vnpy](https://github.com/vnpy/vnpy) | 46k | 中国量化框架事实标准：CTP 网关、事件驱动引擎、国内期货期权接入 |
 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | 32k | Rust 核心的高性能事件驱动交易引擎 |
 | [backtrader](https://github.com/mementum/backtrader) | 24k* | Python 回测库 |
+| [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14k | 自托管 AI 交易操作系统：研究→策略生成→回测→模拟/实盘执行→监控 |
+| [vectorbt](https://github.com/polakowo/vectorbt) | 10k | 向量化回测引擎——组合级扫描与参数遍历，NumPy 速度 |
 | [zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) | 2k* | 事件驱动回测，Quantopian 血统 |
 
 *Star 数为近似值，以链接页为准。
@@ -179,8 +181,17 @@ _CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快
 | [yfinance](https://github.com/ranaroussi/yfinance) | 26k | Yahoo Finance 下载器——原型阶段拿全球日线最快的方式 |
 | [akshare](https://github.com/akfamily/akshare) | 23k | 免费中国数据（A 股、宏观、期货、基金）——开源项目里用得最多的中文数据源 |
 | [tushare](https://github.com/waditu/tushare) | 15k | 中文金融数据 API，带点时（point-in-time）财务字段（token 制，部分档位收费） |
+| [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5.6k | 基本面与财务比率引擎：100+ 指标（业绩/估值/风险/技术面）统一 API，多家数据商之上的一致层 |
 
-**没人替你搭的那座桥**：接入已经解决（上面五个工具覆盖一切原型需求），但**点时正确性没有**——只有 tushare 显式暴露公告时点；其余工具给你的都是"今天的快照"。在数据碰回测之前，先用快照/保管纪律把它管起来（见[定价与衍生品](#定价与衍生品)，同样的病往下走一层的版本）。
+**MCP 服务器（Agent 原生的接入层）**
+
+| 服务器 | ★ | 给 Agent 什么 |
+|---|---:|---|
+| [opennews-mcp](https://github.com/6551Team/opennews-mcp) | 2.5k | 85+ 新闻源（市场/加密），带 AI 影响力评分与交易信号——Agent 直接拉取的新闻流，不用爬虫 |
+| [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1.2k | Alpaca 官方券商 MCP：美股行情+交易执行（模拟/实盘）——厂商开始 REST 与 MCP 并行发货 |
+| [FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) | 879 | Tushare 之上 19 个工具：A/港/美/基金/债券/期货/宏观 K 线，多源 fallback，指标本地计算 |
+
+**没人替你搭的那座桥**：接入已经解决（上面的工具覆盖一切原型需求），但**点时正确性没有**——只有 tushare 显式暴露公告时点；其余工具给你的都是"今天的快照"。在数据碰回测之前，先用快照/保管纪律把它管起来（见[定价与衍生品](#定价与衍生品)，同样的病往下走一层的版本）。
 
 ## 风险与组合
 
@@ -188,6 +199,7 @@ _CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快
 |---|---|
 | [QOBLIB](https://github.com/ZIB-AOPT/QOBLIB)（59★） | 量子优化基准套件——组合优化是其十大问题类之一（注意：量子计算，非量化金融） |
 | [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt) | 经典组合优化（均值-方差、Black-Litterman、风险平价） |
+| [skfolio](https://github.com/skfolio/skfolio)（2.8k★） | scikit-learn 接口的组合优化：estimator/transformer/pipeline，均值-方差、风险平价、Black-Litterman、因子模型 |
 | [riskfolio-lib](https://github.com/dcajasn/Riskfolio-Lib) | 组合风险分析与优化 |
 
 ## 定价与衍生品
@@ -243,6 +255,7 @@ _CI 每周自动更新 · 最近一次 2026-12-08 · 周增量相对上一次快
 | 资源 | ★ | 说明 |
 |---|---|---|
 | [thuquant/awesome-quant](https://github.com/thuquant/awesome-quant) | 5.7k | 中国的 Quant 相关资源索引 |
+| [Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 4.3k | A/港/美股投研工作台：168 个数据端点——自选持仓、每日复盘、产业研究、个股深挖、回测、研报库，可接 MCP |
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | 中文优先的 LLM 因子挖掘框架 |
 | Vibe-Trading 飞书/微信群 | — | 见 [Vibe-Trading 仓库](https://github.com/HKUDS/Vibe-Trading) |
 

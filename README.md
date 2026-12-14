@@ -23,37 +23,37 @@ Different from existing lists:
 ## Leaderboard
 
 <!-- BEGIN: leaderboard -->
-_Auto-updated weekly by CI · last run 2026-12-08 · weekly Δ compares against the previous snapshot._
+_Auto-updated weekly by CI · last run 2026-12-14 · weekly Δ compares against the previous snapshot._
 
 **Top 10 by total stars**
 
 | # | Project | ★ | Weekly Δ |
 |---|---|---:|---:|
-| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 125.8k | +159 |
-| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76.9k | +381 |
-| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.2k | +48 |
-| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +25 |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.7k | +55 |
-| 6 | [qlib](https://github.com/microsoft/qlib) | 50.9k | +29 |
-| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 48.6k | +99 |
-| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +25 |
-| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.1k | +21 |
-| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39.8k | +67 |
+| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126.3k | +649 |
+| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77.3k | +845 |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.3k | +229 |
+| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +86 |
+| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.9k | +289 |
+| 6 | [qlib](https://github.com/microsoft/qlib) | 51.1k | +166 |
+| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 49.2k | +685 |
+| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +100 |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.2k | +107 |
+| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40.1k | +287 |
 
 **Top 10 by weekly gain**
 
 | # | Project | Weekly Δ | ★ |
 |---|---|---:|---:|
-| 1 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +381 | 76.9k |
-| 2 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +159 | 125.8k |
-| 3 | [Kronos](https://github.com/shiyu-coder/Kronos) | +99 | 48.6k |
-| 4 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +67 | 39.8k |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | +55 | 57.7k |
-| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +48 | 76.2k |
-| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +47 | 32.1k |
-| 8 | [qlib](https://github.com/microsoft/qlib) | +29 | 50.9k |
-| 9 | [akshare](https://github.com/akfamily/akshare) | +29 | 23.6k |
-| 10 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +25 | 65.1k |
+| 1 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +845 | 77.3k |
+| 2 | [Kronos](https://github.com/shiyu-coder/Kronos) | +685 | 49.2k |
+| 3 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +649 | 126.3k |
+| 4 | [freqtrade](https://github.com/freqtrade/freqtrade) | +289 | 57.9k |
+| 5 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +287 | 40.1k |
+| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +229 | 76.3k |
+| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +206 | 32.3k |
+| 8 | [qlib](https://github.com/microsoft/qlib) | +166 | 51.1k |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | +107 | 45.2k |
+| 10 | [akshare](https://github.com/akfamily/akshare) | +105 | 23.7k |
 <!-- END: leaderboard -->
 
 ## Contents
@@ -88,8 +88,9 @@ Multi-agent LLM frameworks that analyze markets, debate, and make trading decisi
 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) (DSA) | 76k | Daily LLM research for 6 markets (CN/HK/US/JP/KR/TW): multi-source quotes + news → decision dashboard (score, entry/exit levels, risk alerts) pushed to WeCom/Feishu/TG/email; runs free on forked GitHub Actions. arXiv:2608.26990 | Evidence-aware orchestration with a real outcome loop: every signal scored hit/miss/neutral against forward 1/3/5/10d closes, skills auto-promoted ≥60% / demoted ≤40% hit rate, calibration gated at n≥30 — generator/judge separation, rare discipline in retail tools |
 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64k | AI hedge fund team: Graham/Buffett/Munger investor agents → fund manager synthesis | Each "investor" is a system-prompt agent — cleanest example of persona-as-strategy; lists TypeSafe (Jev) as a first-class provider |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 37k | Personal trading agent; FastAPI + React; Shadow Account (paper trading first) | The "safe onboarding" design (shadow before real) is the trust pattern every AI-finance product needs |
+| [tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | 1.5k | Persistent memory + decision audit trail for trading agents: logs every trade decision, recalls past setups weighted by outcome, tamper-evident chain | The memory half of agent accountability — DSA grades yesterday's calls, tradememory keeps them recallable; an agent without this forgets every lesson it paid for |
 
-**The pattern across all four**: LLM agents propose (analysis, debate, thesis), decision models judge (is this signal? what conviction level?), code composes the trade. This maps directly to the [decision-model contract](https://github.com/vicfei/awesome-jev-prompts) (model proposes, Jev answers, code decides). DSA closes the loop the others leave open — forward outcome scoring grades yesterday's calls, so opinions accumulate a track record instead of evaporating.
+**The pattern across the frameworks**: LLM agents propose (analysis, debate, thesis), decision models judge (is this signal? what conviction level?), code composes the trade. This maps directly to the [decision-model contract](https://github.com/vicfei/awesome-jev-prompts) (model proposes, Jev answers, code decides). The loop closes in two halves: DSA grades yesterday's calls (the judge), tradememory keeps them recallable (the memory) — opinions accumulate a track record instead of evaporating.
 
 ## Factor Discovery with AI
 
@@ -98,7 +99,9 @@ LLM agents that mine, evolve, and validate alpha factors.
 | Project | ★ | What it does | Why AI engineers care |
 |---|---:|---|---|
 | [RD-Agent](https://github.com/microsoft/RD-Agent) (Microsoft) | 15k | General R&D automation; quant scenario (RD-Agent-Q) does factor-model co-optimization. $10 cost, 2× ARR vs benchmark factor libraries | The "agent that does research" paradigm — factor hypothesis → code → evaluate → iterate, all autonomous |
+| [ai_quant_trade](https://github.com/charliedream1/ai_quant_trade) | 6.8k | Multi-factor cross-section reference implementation: factor calc → Z-score → equal/IC-weighted → TopN, part of a Chinese AI-quant learning series | The non-LLM baseline — make your LLM-mined factor portfolio beat this transparent pipeline before believing any agent |
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | LLM-driven self-evolving factor mining via trajectory evolution. arXiv:2602.07085 | Evolutionary strategies + LLM hypothesis generation = automated alpha discovery without human factor intuition |
+| [alphalens-reloaded](https://github.com/stefan-jansen/alphalens-reloaded) | 714 | Single-factor evaluation standard: IC & decay, quantile returns, turnover — the maintained Quantopian alphalens fork | The judge leg of this section: agents mine factors, alphalens-style discipline scores them — mining without this evaluation is self-deception |
 | [AlphaAgent](https://github.com/RndmVariableQ/AlphaAgent) | 426 | A-share multi-factor framework: DSL factor expressions + FactorZoo evaluation + optional LLM mining | Clean engineering: factors as DSL (not Python), evaluation pipeline with IC/turnover/quantile reports |
 
 **The shared insight**: factor mining is a search problem (huge expression space) × evaluation problem (overfitting risk). LLM agents narrow the search; disciplined evaluation (walk-forward, out-of-sample) prevents self-deception. Same as hyperparameter search in ML, but the search space is financial logic.
@@ -115,9 +118,6 @@ Typed questions (Choice/Score/Noul) applied to financial judgments — the quest
 | [Clef](https://huggingface.co/Cloudflare/clef) (Cloudflare) | Apache-2.0 open weights; vision + 64k context; Jev-compatible |
 
 **Why this matters for quant**: financial decisions are high-frequency small judgments ("is this signal?", "how strong is the evidence?", "what regime?") — exactly the shape decision models optimize for. Calibration (0.7 = 7 out of 10 correct) maps directly to position sizing.
-
-
-**Practice note** — [Decision signal gating](notes/decision-signal-gating.md): the two-stage cascade (Noul gate → conviction Score) that filters a trading agent's input stream before it reaches reasoning — threshold directions (bias toward false-pass: a dropped signal is unrecoverable alpha, a passed meme costs one analysis cycle), four finance-specific failure modes (the gate is near-sighted, filters noise not manipulation, regime drift, Chinese forum dialects), and the compliance boundary (the gate ranks what analysts see; it never decides what the account buys).
 
 ## Foundation Models × Finance
 
@@ -155,6 +155,8 @@ The infrastructure layer every AI-quant project builds on.
 | [vnpy](https://github.com/vnpy/vnpy) | 46k | China's de-facto quant trading framework: CTP gateway, event-driven engine, domestic futures/options connectivity |
 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | 32k | High-performance event-driven trading engine with a Rust core |
 | [backtrader](https://github.com/mementum/backtrader) | 24k* | Python backtesting library |
+| [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14k | Self-hosted AI trading OS: research → strategy generation → backtest → paper/live execution → monitoring |
+| [vectorbt](https://github.com/polakowo/vectorbt) | 10k | Vectorized backtesting engine — portfolio-wide scans and parameter sweeps at NumPy speed |
 | [zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) | 2k* | Event-driven backtesting, Quantopian heritage |
 
 *Star counts approximate; check links for current.
@@ -191,8 +193,17 @@ Read of the niche (2026-11): the demand is real — two hosted services already 
 | [yfinance](https://github.com/ranaroussi/yfinance) | 26k | Yahoo Finance downloader — the fastest way to global daily bars for prototypes |
 | [akshare](https://github.com/akfamily/akshare) | 23k | Free Chinese market data (A-shares, macro, futures, funds) — the most-used CN source in open-source projects |
 | [tushare](https://github.com/waditu/tushare) | 15k | Chinese financial data API with point-in-time fundamentals (token-based; some tiers paid) |
+| [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5.6k | Fundamentals & ratios engine: 100+ metrics (performance/valuation/risk/technical) behind one uniform API over multiple vendors — the harmonization layer above raw fundamental data |
 
-**The gap nobody bridges for you**: access is solved (five tools above cover anything you'd prototype with), but point-in-time correctness is not — only tushare exposes announcement timing explicitly; everything else hands you today's snapshot of yesterday. Pair these with a custody/snapshot discipline before anything goes near a backtest (see [Pricing & Derivatives](#pricing--derivatives) for the same problem one layer down).
+**MCP servers (the agent-native access layer)**
+
+| Server | ★ | What it gives your agent |
+|---|---:|---|
+| [opennews-mcp](https://github.com/6551Team/opennews-mcp) | 2.5k | 85+ news sources for markets & crypto with AI impact ratings and trading signals — the news feed agents pull instead of scraping |
+| [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1.2k | Official Alpaca broker MCP: US market data + trading execution (paper & live) — vendors now ship MCP alongside REST |
+| [FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) | 879 | 19 tools over Tushare: A/HK/US/funds/bonds/futures/macro K-lines, multi-source fallback, indicators computed locally |
+
+**The gap nobody bridges for you**: access is solved (the tools above cover anything you'd prototype with), but point-in-time correctness is not — only tushare exposes announcement timing explicitly; everything else hands you today's snapshot of yesterday. Pair these with a custody/snapshot discipline before anything goes near a backtest (see [Pricing & Derivatives](#pricing--derivatives) for the same problem one layer down).
 
 ## Risk & Portfolio
 
@@ -200,6 +211,7 @@ Read of the niche (2026-11): the demand is real — two hosted services already 
 |---|---|
 | [QOBLIB](https://github.com/ZIB-AOPT/QOBLIB) (59★) | Quantum optimization benchmark suite — portfolio optimization is one of ten problem classes (note: quantum computing, not quant finance) |
 | [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt) | Classical portfolio optimization (mean-variance, Black-Litterman, risk parity) |
+| [skfolio](https://github.com/skfolio/skfolio) (2.8k★) | Portfolio optimization with the scikit-learn API — estimators, transformers, pipelines for mean-variance, risk parity, Black-Litterman, factor models |
 | [riskfolio-lib](https://github.com/dcajasn/Riskfolio-Lib) | Portfolio risk analysis and optimization |
 
 ## Pricing & Derivatives
@@ -255,6 +267,7 @@ The layer where star counts stop predicting importance: every institution prices
 | Resource | ★ | Description |
 |---|---|---|
 | [thuquant/awesome-quant](https://github.com/thuquant/awesome-quant) | 5.7k | 中国的 Quant 相关资源索引（中文） |
+| [Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 4.3k | A/HK/US research workbench: 168 data endpoints — watchlist & holdings, daily review, industry research, single-stock deep dives, backtests, report library; MCP-ready |
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | 中文优先的 LLM 因子挖掘框架 |
 | Vibe-Trading 飞书/微信群 | — | 见 [Vibe-Trading repo](https://github.com/HKUDS/Vibe-Trading) |
 
