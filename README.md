@@ -29,31 +29,31 @@ _Auto-updated weekly by CI · last run 2026-12-14 · weekly Δ compares against 
 
 | # | Project | ★ | Weekly Δ |
 |---|---|---:|---:|
-| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126.3k | +649 |
-| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77.3k | +845 |
-| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.3k | +229 |
-| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +86 |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.9k | +289 |
-| 6 | [qlib](https://github.com/microsoft/qlib) | 51.1k | +166 |
-| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 49.2k | +685 |
-| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +100 |
-| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.2k | +107 |
-| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40.1k | +287 |
+| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126.3k | +1 |
+| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77.3k | -1 |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.3k | +1 |
+| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +0 |
+| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.9k | +0 |
+| 6 | [qlib](https://github.com/microsoft/qlib) | 51.1k | +1 |
+| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 49.2k | +6 |
+| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +0 |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.2k | +0 |
+| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40.1k | +0 |
 
 **Top 10 by weekly gain**
 
 | # | Project | Weekly Δ | ★ |
 |---|---|---:|---:|
-| 1 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +845 | 77.3k |
-| 2 | [Kronos](https://github.com/shiyu-coder/Kronos) | +685 | 49.2k |
-| 3 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +649 | 126.3k |
-| 4 | [freqtrade](https://github.com/freqtrade/freqtrade) | +289 | 57.9k |
-| 5 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +287 | 40.1k |
-| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +229 | 76.3k |
-| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +206 | 32.3k |
-| 8 | [qlib](https://github.com/microsoft/qlib) | +166 | 51.1k |
-| 9 | [ccxt](https://github.com/ccxt/ccxt) | +107 | 45.2k |
-| 10 | [akshare](https://github.com/akfamily/akshare) | +105 | 23.7k |
+| 1 | [Kronos](https://github.com/shiyu-coder/Kronos) | +6 | 49.2k |
+| 2 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +1 | 126.3k |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +1 | 76.3k |
+| 4 | [qlib](https://github.com/microsoft/qlib) | +1 | 51.1k |
+| 5 | [RD-Agent](https://github.com/microsoft/RD-Agent) | +1 | 15.7k |
+| 6 | [TabFM](https://github.com/google-research/tabfm) | +1 | 2.9k |
+| 7 | [zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) | +1 | 2.0k |
+| 8 | [dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas) | +0 | 3 |
+| 9 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +0 | 65.1k |
+| 10 | [freqtrade](https://github.com/freqtrade/freqtrade) | +0 | 57.9k |
 <!-- END: leaderboard -->
 
 ## Contents
@@ -72,6 +72,7 @@ _Auto-updated weekly by CI · last run 2026-12-14 · weekly Δ compares against 
 - [Papers](#papers) — key papers at the AI × finance intersection
 - [Insurance Asset Management](#insurance-asset-management) — 保险资管: the buy-side domain where quant constraints come from
 - [Chinese Ecosystem](#chinese-ecosystem) — 中文资源
+- [Harness Skills & Plugins](#harness-skills--plugins) — cross-harness (Claude Code / Codex / DSH) finance skills worth installing
 
 ---
 
@@ -273,6 +274,17 @@ The layer where star counts stop predicting importance: every institution prices
 | [Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 4.3k | A/HK/US research workbench: 168 data endpoints — watchlist & holdings, daily review, industry research, single-stock deep dives, backtests, report library; MCP-ready |
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | 中文优先的 LLM 因子挖掘框架 |
 | Vibe-Trading 飞书/微信群 | — | 见 [Vibe-Trading repo](https://github.com/HKUDS/Vibe-Trading) |
+
+## Harness Skills & Plugins
+
+Finance skills and plugins for the coding-agent harnesses (Claude Code / Codex / DeepSeek Harness). Deliberately **cross-harness and selective**: the headline projects already ship dual/triple compatibility, so this table does not split by ecosystem, and everything here passed the same star-freshness + activity audit as the rest of the list (2026-12-14). The full DSH installable-plugin map (13k+ entries, daily staleness marks) lives in the sister repo [dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas) — not duplicated here.
+
+| Project | ★ | What it does | Why AI engineers care |
+|---|---:|---|---|
+| [ai-berkshire](https://github.com/xbtlin/ai-berkshire) | 17k | Four Masters value-investing framework as 18 Claude Code Skill entries / Codex slash prompts: Buffett/Munger/Duan/Li methodologies, multi-agent parallel research | Ships a real anti-hallucination discipline — PE/market-cap/valuation forced through Python Decimal, 15% report sampling with 1% tolerance verdicts, CI-auditable; the "persona school" of finance agents with quality control |
+| [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) (tradermonty) | 11k | Skills for stock investors & traders: market analysis, technical charts, economic calendar, screeners, strategy development | The most-starred practical trading skill pack — evidence that the harness-skill form factor (not the agent framework) is where retail finance tooling actually ships |
+
+**Read of the layer (2026-12)**: harness skills are where methodology (Berkshire-style checklists, chart-reading routines) meets the agent runtime — lighter than a trading-agent framework, heavier than a prompt. What separates the good ones from prompt dumps is exactly what separates this whole list's theme: verifiable claims and outcome discipline (ai-berkshire's Decimal audit, DSA's forward scoring). Two standing rejections: "Claude for Financial Services" is vendor-distributed, not on GitHub, star count unverifiable — excluded; low-quality bulk skill collections stay out until they show either maintenance or a verification story. The DSH vertical lives in [dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas)'s Finance & Markets category — this section stays cross-harness on purpose.
 
 ---
 

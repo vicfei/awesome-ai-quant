@@ -27,31 +27,31 @@ _CI 每周自动更新 · 最近一次 2026-12-14 · 周增量相对上一次快
 
 | # | 项目 | ★ | 周增量 |
 |---|---|---:|---:|
-| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126.3k | +649 |
-| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77.3k | +845 |
-| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.3k | +229 |
-| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +86 |
-| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.9k | +289 |
-| 6 | [qlib](https://github.com/microsoft/qlib) | 51.1k | +166 |
-| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 49.2k | +685 |
-| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +100 |
-| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.2k | +107 |
-| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40.1k | +287 |
+| 1 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126.3k | +1 |
+| 2 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77.3k | -1 |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | 76.3k | +1 |
+| 4 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65.1k | +0 |
+| 5 | [freqtrade](https://github.com/freqtrade/freqtrade) | 57.9k | +0 |
+| 6 | [qlib](https://github.com/microsoft/qlib) | 51.1k | +1 |
+| 7 | [Kronos](https://github.com/shiyu-coder/Kronos) | 49.2k | +6 |
+| 8 | [vnpy](https://github.com/vnpy/vnpy) | 46.7k | +0 |
+| 9 | [ccxt](https://github.com/ccxt/ccxt) | 45.2k | +0 |
+| 10 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40.1k | +0 |
 
 **周增速 Top 10**
 
 | # | 项目 | 周增量 | ★ |
 |---|---|---:|---:|
-| 1 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +845 | 77.3k |
-| 2 | [Kronos](https://github.com/shiyu-coder/Kronos) | +685 | 49.2k |
-| 3 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +649 | 126.3k |
-| 4 | [freqtrade](https://github.com/freqtrade/freqtrade) | +289 | 57.9k |
-| 5 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +287 | 40.1k |
-| 6 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +229 | 76.3k |
-| 7 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | +206 | 32.3k |
-| 8 | [qlib](https://github.com/microsoft/qlib) | +166 | 51.1k |
-| 9 | [ccxt](https://github.com/ccxt/ccxt) | +107 | 45.2k |
-| 10 | [akshare](https://github.com/akfamily/akshare) | +105 | 23.7k |
+| 1 | [Kronos](https://github.com/shiyu-coder/Kronos) | +6 | 49.2k |
+| 2 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | +1 | 126.3k |
+| 3 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | +1 | 76.3k |
+| 4 | [qlib](https://github.com/microsoft/qlib) | +1 | 51.1k |
+| 5 | [RD-Agent](https://github.com/microsoft/RD-Agent) | +1 | 15.7k |
+| 6 | [TabFM](https://github.com/google-research/tabfm) | +1 | 2.9k |
+| 7 | [zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) | +1 | 2.0k |
+| 8 | [dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas) | +0 | 3 |
+| 9 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | +0 | 65.1k |
+| 10 | [freqtrade](https://github.com/freqtrade/freqtrade) | +0 | 57.9k |
 <!-- END: leaderboard -->
 
 ## 目录
@@ -70,6 +70,7 @@ _CI 每周自动更新 · 最近一次 2026-12-14 · 周增量相对上一次快
 - [论文](#论文)——AI × 金融交叉领域关键论文
 - [保险资管](#保险资管)——买方约束的来源，量化固收的最大机构场景
 - [中文生态](#中文生态)
+- [Harness 技能与插件](#harness-技能与插件)——跨 harness（Claude Code / Codex / DSH）值得装的金融技能
 
 ---
 
@@ -261,6 +262,17 @@ _CI 每周自动更新 · 最近一次 2026-12-14 · 周增量相对上一次快
 | [Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 4.3k | A/港/美股投研工作台：168 个数据端点——自选持仓、每日复盘、产业研究、个股深挖、回测、研报库，可接 MCP |
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | 中文优先的 LLM 因子挖掘框架 |
 | Vibe-Trading 飞书/微信群 | — | 见 [Vibe-Trading 仓库](https://github.com/HKUDS/Vibe-Trading) |
+
+## Harness 技能与插件
+
+编码 Agent harness（Claude Code / Codex / DeepSeek Harness）的金融技能与插件。刻意**跨 harness 且精选**：头部项目本就双/三生态兼容，不按生态分表；本表条目与清单其余部分过同一道核验（星数新鲜度 + 活跃度，2026-12-14）。DSH 可装插件的完整活地图（1.3 万+ 条目、每日停更标记）在姊妹仓 [dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas)——此处不重复收录。
+
+| 项目 | ★ | 做什么 | AI 工程师为什么在意 |
+|---|---:|---|---|
+| [ai-berkshire](https://github.com/xbtlin/ai-berkshire) | 17k | 四大师价值投资框架拆成 18 个 Claude Code Skill 入口 / Codex slash prompts：巴菲特/芒格/段永平/李录方法论，多 Agent 并行研究 | 自带真实反幻觉纪律——PE/市值/估值强制走 Python Decimal、15% 报告抽检 + 1% 容差判决、可接 CI 审计；金融 Agent"人设学派"里带质检的一家 |
+| [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)（tradermonty） | 11k | 股票投资者/交易员技能集：市场分析、技术图表、经济日历、选股器、策略开发 | 星数最高的实战交易技能包——证明零售金融工具真正出货的形态是 harness 技能，而非 Agent 框架 |
+
+**本层判读（2026-12）**：harness 技能是方法论（伯克利式清单、读图例行程序）与 Agent 运行时相遇的地方——比交易 Agent 框架轻，比 prompt 重。好技能与 prompt 大杂烩的分界线，恰好就是整份清单的主题：**可验证主张与结局纪律**（ai-berkshire 的 Decimal 审计、DSA 的前向打分）。两条常设拒绝项："Claude for Financial Services" 走厂商分发不在 GitHub、星数无法核验——不收；低质量批发技能集在拿出维护迹象或验证叙事之前不收。DSH 垂直在 [dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas) 的「金融与行情」分类——本板块刻意保持跨 harness。
 
 ---
 
