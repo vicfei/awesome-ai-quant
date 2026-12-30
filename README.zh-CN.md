@@ -196,6 +196,7 @@ _CI 每周自动更新 · 最近一次 2026-12-29 · 周增量相对上一次快
 | [opennews-mcp](https://github.com/6551Team/opennews-mcp) | 2.5k | 85+ 新闻源（市场/加密），带 AI 影响力评分与交易信号——Agent 直接拉取的新闻流，不用爬虫 |
 | [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1.2k | Alpaca 官方券商 MCP：美股行情+交易执行（模拟/实盘）——厂商开始 REST 与 MCP 并行发货 |
 | [FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) | 879 | Tushare 之上 19 个工具：A/港/美/基金/债券/期货/宏观 K 线，多源 fallback，指标本地计算 |
+| [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) | 6 | 免密托管 MCP，韩国股票（KOSPI·KOSDAQ·KONEX）：T+1 结算收盘价与日线、DART 公告接收时间与公告后价格路径、业绩——仅收盘后数据，无需 API key |
 
 **没人替你搭的那座桥**：接入已经解决（上面的工具覆盖一切原型需求），但**点时正确性没有**——只有 tushare 显式暴露公告时点；其余工具给你的都是"今天的快照"。在数据碰回测之前，先用快照/保管纪律把它管起来（见[定价与衍生品](#定价与衍生品)，同样的病往下走一层的版本）。
 

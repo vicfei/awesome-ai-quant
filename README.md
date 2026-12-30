@@ -208,6 +208,7 @@ Read of the niche (2026-11): the demand is real — two hosted services already 
 | [opennews-mcp](https://github.com/6551Team/opennews-mcp) | 2.5k | 85+ news sources for markets & crypto with AI impact ratings and trading signals — the news feed agents pull instead of scraping |
 | [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1.2k | Official Alpaca broker MCP: US market data + trading execution (paper & live) — vendors now ship MCP alongside REST |
 | [FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) | 879 | 19 tools over Tushare: A/HK/US/funds/bonds/futures/macro K-lines, multi-source fallback, indicators computed locally |
+| [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) | 6 | Keyless hosted MCP for Korean equities (KOSPI·KOSDAQ·KONEX): T+1 settled closes with daily history, DART filing receipt times and post-filing price paths, and earnings — end-of-day only, no API key |
 
 **The gap nobody bridges for you**: access is solved (the tools above cover anything you'd prototype with), but point-in-time correctness is not — only tushare exposes announcement timing explicitly; everything else hands you today's snapshot of yesterday. Pair these with a custody/snapshot discipline before anything goes near a backtest (see [Pricing & Derivatives](#pricing--derivatives) for the same problem one layer down).
 
