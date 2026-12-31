@@ -98,6 +98,7 @@ _CI 每周自动更新 · 最近一次 2026-12-29 · 周增量相对上一次快
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | LLM 驱动的自进化因子挖掘。arXiv:2602.07085 | 进化策略 + LLM 假设生成 = 不需要人类因子直觉的自动 alpha 发现 |
 | [alphalens-reloaded](https://github.com/stefan-jansen/alphalens-reloaded) | 714 | 单因子评估标准：IC 及衰减、分层收益、换手率——Quantopian alphalens 的维护版 | 本板块的"裁判"腿：Agent 负责挖，alphalens 纪律负责打分——没有这层评估的挖掘就是自欺 |
 | [AlphaAgent](https://github.com/RndmVariableQ/AlphaAgent) | 426 | A 股多因子框架：DSL 因子表达 + FactorZoo 评估 + 可选 LLM 挖掘 | 工程化好：因子用 DSL（不是 Python）、评估管线带 IC/换手/分位报告 |
+| [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) | 13 | 用 LLM 多 agent 方法自动挖掘因子 (alpha)。arXiv:2608.11250 | 在 WorldQuant BRAIN 上提交的 60 次中，拿到了 17 个 SPECTACULAR，Fitness 最高 9.50，Sharpe 最高 3.48 |
 
 **共同洞见**：因子挖掘是搜索问题（巨大表达式空间）× 评估问题（过拟合风险）。LLM Agent 收窄搜索；纪律性评估（walk-forward、样本外）防止自欺。
 
