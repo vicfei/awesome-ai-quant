@@ -229,6 +229,7 @@ _CI 每周自动更新 · 最近一次 2026-12-29 · 周增量相对上一次快
 | [RD-Agent(Q)](https://arxiv.org/abs/2505.15155) | 2025-05 | 首个数据中心多 Agent 量化框架；$10 成本 2× ARR |
 | [LimiX-2](https://arxiv.org/abs/2609.17488) | 2026-09 | 联合建模 + 因果感知；BCCO 信用评分第一 |
 | [TabPFN](https://arxiv.org/abs/2504.05341) | 2025-04 (Nature) | 表格基础模型，上下文学习 |
+| [LLMs Meet Finance](https://arxiv.org/abs/2504.13125) | 2025-04 | 对 Qwen2.5 和 DeepSeek-R1 分三阶段微调（SFT、DPO、用自合成 CoT 数据做 RL），在 Open FinLLM Leaderboard 上，NER 的 F1 从 0.14 提到 0.72，DPO 把输出过长的比例从 54.7% 降到 1.7% |
 
 ## 保险资管
 
