@@ -241,6 +241,7 @@ The layer where star counts stop predicting importance: every institution prices
 | [RD-Agent(Q): Automated factor-model co-optimization](https://arxiv.org/abs/2505.15155) | 2025-05 | First data-centric multi-agent framework for quant; $10 cost 2× ARR |
 | [LimiX-2: Structured-data foundation model with causal awareness](https://arxiv.org/abs/2609.17488) | 2026-09 | Joint modeling p(x,y\|context); BCCO credit-scoring #1 |
 | [TabPFN: Accurate predictions on small data](https://arxiv.org/abs/2504.05341) | 2025-04 (Nature) | Tabular foundation model, in-context learning |
+| [LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard](https://arxiv.org/abs/2504.13125) | 2025-04 | Fine-tunes Qwen2.5 and DeepSeek-R1 with SFT, DPO, and RL; NER F1 0.14 → 0.72; DPO reduces overlength outputs from 54.7% to 1.7% |
 
 ## Insurance Asset Management
 
