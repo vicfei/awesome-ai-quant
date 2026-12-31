@@ -104,6 +104,7 @@ LLM agents that mine, evolve, and validate alpha factors.
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1.6k | LLM-driven self-evolving factor mining via trajectory evolution. arXiv:2602.07085 | Evolutionary strategies + LLM hypothesis generation = automated alpha discovery without human factor intuition |
 | [alphalens-reloaded](https://github.com/stefan-jansen/alphalens-reloaded) | 714 | Single-factor evaluation standard: IC & decay, quantile returns, turnover — the maintained Quantopian alphalens fork | The judge leg of this section: agents mine factors, alphalens-style discipline scores them — mining without this evaluation is self-deception |
 | [AlphaAgent](https://github.com/RndmVariableQ/AlphaAgent) | 426 | A-share multi-factor framework: DSL factor expressions + FactorZoo evaluation + optional LLM mining | Clean engineering: factors as DSL (not Python), evaluation pipeline with IC/turnover/quantile reports |
+| [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) | 13 | LLM multi-agent alpha mining; an independent reviewer reruns evaluations and can veto candidates. arXiv:2608.11250 | A reviewer with a fresh context checks each factor; 17 of 60 WorldQuant BRAIN submissions reached SPECTACULAR |
 
 **The shared insight**: factor mining is a search problem (huge expression space) × evaluation problem (overfitting risk). LLM agents narrow the search; disciplined evaluation (walk-forward, out-of-sample) prevents self-deception. Same as hyperparameter search in ML, but the search space is financial logic.
 
